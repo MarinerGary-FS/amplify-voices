@@ -14,14 +14,18 @@ function PageHero() {
           Programs &amp; Services
         </p>
         <h1 className="text-5xl md:text-6xl font-bold text-offwhite leading-tight tracking-tight mb-6">
-          Structured Experiences.
+          Leadership Development
           <br />
-          <em className="not-italic text-purple">Measurable Results.</em>
+          That Shows Up in
+          <br />
+          <em className="not-italic text-purple">Real Moments.</em>
         </h1>
         <p className="text-offwhite/60 text-xl leading-relaxed max-w-2xl">
-          Our programs are facilitated, experiential, and designed around one
-          outcome: sustained behavior change in how your people lead and
-          communicate.
+          Most programs teach leadership.
+          <br />
+          We put leaders in situations where they have to use it —
+          <br />
+          in real time, under pressure, without over-preparation.
         </p>
       </div>
     </section>
@@ -61,11 +65,16 @@ function FeaturedProgram() {
               <br />
               Emotional Intelligence
             </h2>
+            <p className="text-charcoal text-lg leading-relaxed mb-2">
+              This is not a course.
+            </p>
             <p className="text-charcoal text-lg leading-relaxed mb-5">
-              This is not a course. This is not a workshop. This is a
-              structured, facilitated experience that changes how individuals
-              and teams communicate, lead, and show up — especially under
-              pressure.
+              This is not a workshop.
+            </p>
+            <p className="text-charcoal text-lg leading-relaxed mb-5">
+              This is a structured, facilitated experience designed to change
+              how individuals communicate, respond, and lead — especially
+              under pressure.
             </p>
             <p className="text-charcoal text-lg leading-relaxed mb-8">
               Every week builds on the last. Every session is active. Every
@@ -257,9 +266,12 @@ function CommChangePitch() {
           <em className="not-italic text-purple">nothing else will.</em>
         </h2>
         <p className="text-offwhite/60 text-lg leading-relaxed max-w-2xl mx-auto">
-          You can invest in strategy, systems, and talent — but if leaders
-          can&apos;t communicate clearly under pressure, those investments break
-          down. This program exists to fix that.
+          You can invest in strategy, systems, and talent —
+          <br />
+          but if leaders can&apos;t communicate clearly, handle tension, and
+          show up under pressure, those investments break down.
+          <br /><br />
+          This program exists to close that gap.
         </p>
       </div>
     </section>

@@ -145,7 +145,7 @@ function SectorSection({
                 : "text-gold hover:text-offwhite"
             }`}
           >
-            Start a conversation
+            Explore the Program
             <ArrowRight
               size={14}
               className="group-hover:translate-x-1 transition-transform"
@@ -172,9 +172,10 @@ function EnvChangeProblem() {
           <em className="not-italic text-purple">The problem doesn&apos;t.</em>
         </h2>
         <p className="text-offwhite/60 text-lg leading-relaxed max-w-2xl mx-auto">
-          Corporate teams, frontline workers, athletes, and community leaders
-          all face the same challenge: communication under pressure. That&apos;s
-          what we solve.
+          Corporate teams, frontline workers, athletes, and workforce programs
+          all face the same challenge — communication under pressure.
+          <br /><br />
+          That&apos;s what we solve.
         </p>
       </div>
     </section>
@@ -281,6 +282,26 @@ const sectors: SectorSectionProps[] = [
       "Leaders carry clear voice and presence into every environment",
     ],
     light: false,
+  },
+  {
+    id: "workforce",
+    label: "Workforce Development",
+    headline: "Communication Is the Skill Behind Every Other Skill.",
+    description:
+      "Workforce development programs invest in hard skills — but the gap is almost always communication. We build the capacity that makes every other investment stick.",
+    challenges: [
+      "Participants struggle to advocate for themselves in professional settings",
+      "Teams lack the communication tools to navigate workplace conflict",
+      "Leaders emerge without the presence or voice to be effective",
+      "Progress stalls because interpersonal friction goes unaddressed",
+    ],
+    outcomes: [
+      "Participants communicate with clarity and confidence in professional settings",
+      "Individuals navigate workplace tension without shutting down or escalating",
+      "Emerging leaders develop voice, presence, and communication structure",
+      "Organizations see measurable gains in retention, cohesion, and performance",
+    ],
+    light: true,
   },
   {
     id: "community",

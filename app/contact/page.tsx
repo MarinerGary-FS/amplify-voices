@@ -17,13 +17,16 @@ function PageHero() {
           Get in Touch
         </p>
         <h1 className="text-5xl md:text-6xl font-bold text-offwhite leading-tight tracking-tight mb-6">
-          Let&apos;s Build Something
+          Start With a
           <br />
-          <em className="not-italic text-purple">Real Together.</em>
+          <em className="not-italic text-purple">Free Call.</em>
         </h1>
         <p className="text-offwhite/60 text-xl leading-relaxed max-w-xl mx-auto">
-          Every engagement starts with a conversation. Tell us about your team
-          and your goals — we&apos;ll take it from there.
+          We don&apos;t sell programs on the first call.
+          <br />
+          We listen, ask questions, and help you determine
+          <br />
+          if this is the right fit.
         </p>
       </div>
     </section>
@@ -77,8 +80,8 @@ function ContactSection() {
           <div className="space-y-5 mb-10">
             {[
               "No pressure, no pitch — just a real conversation",
-              "We'll assess your team's current communication landscape",
-              "You'll leave with clarity, regardless of next steps",
+              "Clear understanding of your communication gaps",
+              "Direction on next steps, whatever they are",
             ].map((text) => (
               <div key={text} className="flex items-start gap-3">
                 <CheckCircle2
@@ -198,6 +201,7 @@ function ContactSection() {
                   <option value="corporate">Corporate</option>
                   <option value="municipal">Municipal / Frontline</option>
                   <option value="athletic">Athletic / Performance</option>
+                  <option value="workforce">Workforce Development</option>
                   <option value="community">Community Organization</option>
                   <option value="other">Other</option>
                 </select>

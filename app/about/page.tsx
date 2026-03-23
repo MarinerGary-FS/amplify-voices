@@ -21,9 +21,13 @@ function PageHero() {
           <em className="not-italic text-purple">Core of Leadership.</em>
         </h1>
         <p className="text-offwhite/60 text-xl leading-relaxed max-w-2xl">
-          This is not a productivity hack or a communication seminar. This is a
-          system for developing leaders who know how to connect, confront, and
-          inspire — in applied environments, under sustained pressure.
+          This is not a communication seminar.
+          <br />
+          This is not theory-based leadership development.
+          <br /><br />
+          This is a system designed to develop leaders who can communicate
+          clearly, navigate tension, and show up with presence — in real time,
+          under pressure, when it actually matters.
         </p>
       </div>
     </section>
@@ -46,17 +50,21 @@ function Philosophy() {
             It&apos;s the Foundation.
           </h2>
           <p className="text-charcoal text-lg leading-relaxed mb-5">
-            Every organizational breakdown we&apos;ve witnessed — team
-            dysfunction, failed initiatives, lost talent — traces back to a
-            communication failure at its root.
+            Every breakdown inside organizations — missed expectations,
+            unresolved tension, lack of accountability, disengaged teams —
+            traces back to communication.
           </p>
-          <p className="text-charcoal text-lg leading-relaxed mb-5">
-            Leaders who can communicate with clarity and emotional intelligence
-            don&apos;t just perform better. They reshape environments.
+          <p className="text-charcoal text-base leading-relaxed mb-1 font-medium">
+            Not personality.
+          </p>
+          <p className="text-charcoal text-base leading-relaxed mb-1 font-medium">
+            Not effort.
+          </p>
+          <p className="text-charcoal text-base leading-relaxed mb-5 font-semibold text-ink">
+            Communication.
           </p>
           <p className="text-charcoal text-lg leading-relaxed">
-            That belief is the foundation of everything we build at Amplify
-            Voices.
+            That&apos;s the foundation of everything we build at Amplify Voices.
           </p>
         </div>
         <div className="border border-charcoal/10 rounded-2xl h-80 flex items-center justify-center bg-white/50">
@@ -85,10 +93,25 @@ function OrgFailure() {
             They fail because of communication.
           </em>
         </h2>
-        <p className="text-offwhite/60 text-lg leading-relaxed max-w-2xl mx-auto">
-          Misalignment, hesitation, tension, and avoidance aren&apos;t
-          personality issues. They&apos;re communication breakdowns. And until
-          communication changes, leadership doesn&apos;t.
+        <ul className="text-left max-w-xl mx-auto space-y-3 mb-8">
+          {[
+            "Misalignment that never gets addressed",
+            "Conversations that get avoided",
+            "Feedback that never gets said clearly",
+            "Tension that sits under the surface",
+          ].map((item) => (
+            <li key={item} className="flex items-start gap-3 text-offwhite/60 text-lg">
+              <span className="mt-2.5 w-1.5 h-1.5 rounded-full bg-purple shrink-0" />
+              {item}
+            </li>
+          ))}
+        </ul>
+        <p className="text-offwhite/50 text-base leading-relaxed max-w-xl mx-auto">
+          These aren&apos;t isolated issues.
+          <br />
+          They&apos;re communication patterns.
+          <br />
+          And until those patterns change, leadership doesn&apos;t.
         </p>
       </div>
     </section>
